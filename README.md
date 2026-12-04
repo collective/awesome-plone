@@ -39,6 +39,7 @@ Plone 6 comes with a new default frontend called Volto, which is written in Reac
 * [Themes](#themes)
 * [Develop](#develop)
 * [Sysadmin](#sysadmin)
+* [AI](#ai)
 * [Finding more add-ons](#finding-more-add-ons)
 * [Official resources](#official-resources)
 
@@ -105,7 +106,7 @@ _Products and resources that help developers and users to create and manage site
 * [plone.app.mosaic](https://github.com/plone/plone.app.mosaic) - Powerful and extendable editor that allows users to compose the content of a page with different tiles.
 * [collective.cover](https://github.com/collective/collective.cover) - Cover allows the creation of elaborate covers built around a drag-and-drop interface. Uses the same blocks/tiles ecosystem as plone.app.mosaic but a different approach to editing.
 * [collective.contentsections](https://github.com/collective/collective.contentsections) - Offers a block approach for Plone 6 Classic based entirely on Dexterity content types.
-* [collective.gridlisting](https://github.com/collective/collective.gridlisting) - Adds a dexterity behavior and a browser template to manipulate folder and collection listings by adding Bootstrap 5 CSS classes and `pat-masonry` from patternslib. 
+* [collective.gridlisting](https://github.com/collective/collective.gridlisting) - Adds a dexterity behavior and a browser template to manipulate folder and collection listings by adding Bootstrap 5 CSS classes and `pat-masonry` from patternslib.
 
 
 ## Tiles
@@ -232,7 +233,7 @@ _Add-ons that help developing Plone_
 * [Products.PrintingMailHost](https://github.com/collective/Products.PrintingMailHost) - Log mail messages instead of sending mail.
 * [experimental.gracefulblobmissing](https://github.com/collective/experimental.gracefulblobmissing/) - Gracefully handle missing binary files in Plone.
 * [collective.debugtools](https://github.com/collective/collective.debugtools) - Add remote debugging via debugpy for debugpy-compatible clients like VSCode or PyCharm.
-* [collective.icecream](https://github.com/collective/collective.icecream) - Debug and inspect Plone using the icecream package. 
+* [collective.icecream](https://github.com/collective/collective.icecream) - Debug and inspect Plone using the icecream package.
 * [collective.patchwatcher](https://github.com/collective/collective.patchwatcher) - A companion for keeping track of patched or overridden files.
 * [collective.pdbpp](https://github.com/collective/collective.pdbpp) - Allows you to use the pdbpp package.
 * [collective.relationhelpers](https://github.com/collective/collective.relationhelpers) - Helpers to manage, create, export and rebuild relations in Plone 5.x. For Plone 6 this was merged into Plone core.
@@ -255,6 +256,14 @@ _Add-ons that help admins deploying and maintaining Plone_
 * [dm.historical](https://pypi.org/project/dm.historical) - Access any historical state of your database. Can be useful to find out what happened to objects in the past and to restore accidentally deleted or modified objects.
 * [haufe.requestmonitoring](https://github.com/collective/haufe.requestmonitoring) - Detailed request logging functionality on top of the publication events. Useful to find out what takes longer than it should.
 * [Cloudbrine](https://bluedynamics.github.io/zodb-pgjsonb/ecosystem.html) - A set of add-ons that replace the ZODB and the catalog with PostgreSQL and stores objects as queryable JSONB and can delegate image scaling to Thumbor.
+
+
+## AI
+
+_Tool that help you working with Plone and AI_
+
+* [plone-client](https://plone.github.io/plone-client) - A Python library, command line client, and MCP for Plone sites, built on plone.restapi.
+* [plone-doc-style](https://github.com/plone/plone-doc-style-skill) - Plone documentation style guide as an installable Claude Code skill: Diataxis, MyST, TOC planning, gap analysis.
 
 
 ## Finding more add-ons
